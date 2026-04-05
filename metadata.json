@@ -1,0 +1,5 @@
+{
+  "name": "Pratiksha Dance Academy",
+  "description": "A premier dance school in Sion East, Mumbai, offering various dance styles with a 5-star rating.",
+  "requestFramePermissions": ["geolocation"]
+}
